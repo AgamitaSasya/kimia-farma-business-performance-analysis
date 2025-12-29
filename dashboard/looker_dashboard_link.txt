@@ -1,0 +1,38 @@
+
+---
+
+## 📊 Dashboard
+The processed data was visualized in Google Looker Studio to create a performance analytics dashboard covering:
+
+- Key Performance Indicators (KPI)
+- Annual sales trends
+- Top provinces by sales and transactions
+- Branch rating vs transaction experience
+- Product profitability
+- Geographical distribution of profit
+
+
+---
+
+## 📈 Key Insights
+- Java-based provinces dominate both sales and transaction volume
+- Nett sales peaked in 2022 before a slight decline in 2023
+- Some branches show high branch ratings but lower transaction ratings
+- Certain product categories contribute significantly to nett profit
+
+---
+
+## 🎯 Business Recommendations
+- Improve transaction experience in high-rated branches
+- Focus on high-profit product categories
+- Explore growth opportunities in underperforming provinces
+
+---
+
+## 👤 Author
+Name: Agamita Sasya Cahyani Arista
+Role: Big Data Analyst Intern  
+Program: Rakamin Academy
+
+Dashboard link:
+https://lookerstudio.google.com/reporting/01e156e7-4348-4336-896f-f3fe2f2f50ae
